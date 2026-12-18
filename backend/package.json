@@ -1,0 +1,22 @@
+{
+  "name": "campusdrive-backend",
+  "version": "1.0.0",
+  "description": "CampusDrive multi-tenant SaaS file vault backend (Cloud Hackathon 2026 - Problem 3)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.1",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
