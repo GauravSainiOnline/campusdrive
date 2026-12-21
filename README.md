@@ -73,7 +73,7 @@ If all 800 ABES students open and upload/download files simultaneously:
 2. **Configure Backend (`backend/.env`):**
    Copy `backend/.env.example` to `backend/.env` and fill in values for these variables:
    - `PORT`
-   - `ROLL_NO:  2500320100505`
+   - `ROLL_NO`
    - `FRONTEND_URL`
    - `SUPABASE_URL`
    - `SUPABASE_SERVICE_ROLE_KEY`
