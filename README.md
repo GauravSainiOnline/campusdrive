@@ -120,9 +120,9 @@ If all 800 ABES students open and upload/download files simultaneously:
 ## 7. Important Links
 
 - **Live Demo (Frontend):** `[https://campusdrive-phi.vercel.app]`
-- **Backend `/health` Endpoint:** `[https://campusdrive-llki.onrender.com]/health`
+- **Backend `/health` Endpoint:** `[https://campusdrive-llki.onrender.com/health]`
 - **GitHub Repository:** `[https://github.com/GauravSainiOnline/campusdrive]`
-- **Demo Video (2–3 min):** `[PASTE_UNLISTED_YOUTUBE_OR_DRIVE_URL]`
+- **Demo Video (2–3 min):** `[https://drive.google.com/drive/folders/11OoNrCHni9d5JNcxDlK6MjgUWaeGUyWa?usp=sharing]`
 
 ---
 
