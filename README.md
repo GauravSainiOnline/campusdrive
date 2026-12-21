@@ -3,7 +3,7 @@
 ## 1. Project Overview
 
 - **Project Name:** CampusDrive
-- **Name:** [Your Full Name]
+- **Name:** [GAURAV SAINI]
 - **University Roll Number:** 2500320100505
 - **Problem Chosen:** Problem 3 — CampusDrive
 - **Summary:** Multi-tenant SaaS file vault with cloud object storage, 15 MB quota, versioning, expiring links. *(14 words)*
@@ -73,7 +73,7 @@ If all 800 ABES students open and upload/download files simultaneously:
 2. **Configure Backend (`backend/.env`):**
    Copy `backend/.env.example` to `backend/.env` and fill in values for these variables:
    - `PORT`
-   - `ROLL_NO`
+   - `ROLL_NO:  2500320100505`
    - `FRONTEND_URL`
    - `SUPABASE_URL`
    - `SUPABASE_SERVICE_ROLE_KEY`
@@ -119,9 +119,9 @@ If all 800 ABES students open and upload/download files simultaneously:
 
 ## 7. Important Links
 
-- **Live Demo (Frontend):** `[PASTE_VERCEL_URL]`
-- **Backend `/health` Endpoint:** `[PASTE_RENDER_URL]/health`
-- **GitHub Repository:** `[PASTE_GITHUB_REPO_URL]`
+- **Live Demo (Frontend):** `[https://campusdrive-phi.vercel.app]`
+- **Backend `/health` Endpoint:** `[https://campusdrive-llki.onrender.com]/health`
+- **GitHub Repository:** `[https://github.com/GauravSainiOnline/campusdrive]`
 - **Demo Video (2–3 min):** `[PASTE_UNLISTED_YOUTUBE_OR_DRIVE_URL]`
 
 ---
